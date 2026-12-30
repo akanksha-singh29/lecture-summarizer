@@ -1,0 +1,4 @@
+﻿Lecture 3: Operating Systems
+Processes vs threads.
+Deadlock conditions : mutual exclusion, hold and wait, no preemptions, circular wait.
+CPU scheduling: FCFS,SFJ, Round Robin.
